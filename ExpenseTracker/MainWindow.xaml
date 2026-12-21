@@ -1,7 +1,7 @@
 <Window x:Class="ExpenseTracker.MainWindow"
         xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-        Title="Учёт расходов" Height="250" Width="400">
+        Title="Учёт внутриофисных расходов" Height="250" Width="400">
     <StackPanel Margin="20">
         <TextBlock Text="ИС учёта внутриофисных расходов" FontSize="16" FontWeight="Bold"/>
         <TextBlock Text="Выберите действие:" Margin="0,10,0,0"/>
