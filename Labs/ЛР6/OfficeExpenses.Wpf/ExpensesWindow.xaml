@@ -1,0 +1,18 @@
+<Window x:Class="OfficeExpenses.Wpf.ExpensesWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Учёт внутриофисных расходов" Height="460" Width="820"
+        WindowStartupLocation="CenterScreen" Loaded="Window_Loaded">
+    <DockPanel Margin="12">
+        <TextBlock x:Name="GreetingText" DockPanel.Dock="Top" FontSize="16" FontWeight="Bold" Margin="0,0,0,10"/>
+        <DataGrid x:Name="ExpensesGrid" AutoGenerateColumns="False" IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Дата" Binding="{Binding Дата, StringFormat=dd.MM.yyyy}" Width="90"/>
+                <DataGridTextColumn Header="Отдел" Binding="{Binding Отдел}" Width="*"/>
+                <DataGridTextColumn Header="Вид расхода" Binding="{Binding ВидРасхода}" Width="*"/>
+                <DataGridTextColumn Header="Сумма, руб." Binding="{Binding Сумма, StringFormat=N2}" Width="100"/>
+                <DataGridTextColumn Header="№ чека" Binding="{Binding Чек}" Width="100"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </DockPanel>
+</Window>

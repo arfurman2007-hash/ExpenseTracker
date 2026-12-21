@@ -1,0 +1,16 @@
+<Window x:Class="OfficeExpenses.Wpf.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Учёт внутриофисных расходов — авторизация" Height="360" Width="420"
+        WindowStartupLocation="CenterScreen" ResizeMode="NoResize">
+    <StackPanel Margin="30,20">
+        <TextBlock Text="Вход в систему" FontSize="20" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,12"/>
+        <TextBlock Text="E-mail (логин)" Style="{StaticResource Caption}"/>
+        <TextBox x:Name="LoginBox" Height="26"/>
+        <TextBlock Text="Пароль" Style="{StaticResource Caption}"/>
+        <PasswordBox x:Name="PasswordBox" Height="26"/>
+        <TextBlock x:Name="ErrorText" Foreground="Firebrick" TextWrapping="Wrap" Margin="0,8,0,0"/>
+        <Button x:Name="SignInButton" Content="Войти" Height="32" Margin="0,12,0,0" Click="SignInButton_Click" IsDefault="True"/>
+        <Button x:Name="RegisterButton" Content="Регистрация" Height="28" Margin="0,8,0,0" Click="RegisterButton_Click"/>
+    </StackPanel>
+</Window>
