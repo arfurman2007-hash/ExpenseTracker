@@ -1,0 +1,23 @@
+## Временные и служебные файлы Visual Studio / .NET
+.vs/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.suo
+*.userosscache
+*.cache
+*.log
+*.tmp
+packages/
+TestResults/
+## Сборка CMake
+_build*/
+CMakeCache.txt
+CMakeFiles/
+## Системные файлы
+.DS_Store
+Thumbs.db
