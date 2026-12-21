@@ -8,5 +8,11 @@ namespace ExpenseTracker
         {
             InitializeComponent();
         }
+
+        private void ExpensesButton_Click(object sender, RoutedEventArgs e)
+        {
+            new ExpensesWindow().Show();
+            Close();
+        }
     }
 }
