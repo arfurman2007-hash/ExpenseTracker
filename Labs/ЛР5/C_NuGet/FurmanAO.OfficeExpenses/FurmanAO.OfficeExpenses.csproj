@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <!-- netstandard2.0: пакет подключается и в .NET Framework (WPF), и в .NET Core / .NET 5+ -->
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <LangVersion>8.0</LangVersion>
+    <RootNamespace>FurmanAO.OfficeExpenses</RootNamespace>
+
+    <!-- Сведения о NuGet-пакете -->
+    <PackageId>FurmanAO.OfficeExpenses</PackageId>
+    <Version>1.0.0</Version>
+    <Authors>Furman Artem</Authors>
+    <Company>ISPO SPbPU</Company>
+    <Description>Расчёт остатка месячного норматива отдела и проверка лимитов внутриофисных расходов (учебный пакет, ИСРПО ЛР5).</Description>
+    <PackageTags>expenses;accounting;education</PackageTags>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="README.md" Pack="true" PackagePath="\" />
+  </ItemGroup>
+
+</Project>

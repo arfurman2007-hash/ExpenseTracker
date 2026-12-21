@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Пакет, скачанный из nuget.org (после публикации) или из локальной папки -->
+    <PackageReference Include="FurmanAO.OfficeExpenses" Version="1.0.0" />
+  </ItemGroup>
+
+</Project>
